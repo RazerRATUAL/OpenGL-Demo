@@ -1,0 +1,21 @@
+# Build directories & compiled binaries
+cmake-build-*/
+build/
+OpenGLProject
+*.exe
+*.o
+
+# IDE files
+.idea/
+.vscode/
+.vs/
+*.user
+
+# Archives & OS junk
+*.zip
+*.ZIP
+.DS_Store
+Thumbs.db
+
+# Unused starter teapot model
+models/teapot/
