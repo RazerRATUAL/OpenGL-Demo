@@ -4,6 +4,8 @@ A real-time, photorealistic 3D scene built in **C++17** and **OpenGL 4.1 Core Pr
 
 ---
 
+![Application screenshot](appscreeenshot.png)
+
 ## Features
 
 - **3D Scene & Assets**: Crytek Sponza Atrium + textured LeBron James statue loaded via `tiny_obj_loader` and `stb_image` (diffuse, specular, and `map_d` alpha-cutout masks, trilinear mipmaps, sRGB framebuffer, 4× MSAA).
